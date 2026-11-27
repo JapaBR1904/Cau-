@@ -1,13 +1,13 @@
 # Relatório de edição: *Vozes da Resistência: A Revolta de Manuel Congo (1838)*
 
-História · Prof. Nicolas Labriola · 2º EM B · ETEC · 27/11/2026
+História · Prof. Nicolas Labriola · 2º DS B · ETEC · 27/11/2026
 
 ## 1. Entregas (pasta `documentario/exportacao/`)
 
 | Arquivo | Conteúdo |
 |---|---|
-| `Revolta_de_Manuel_Congo_FINAL.mp4` | Vídeo final: **6min24s**, H.264 High, 1920×1080, 16:9, 30 fps, AAC 48 kHz estéreo 192 kbps, *faststart*, **180 MB** |
-| `Legendas.srt` | 85 legendas, sincronizadas com a linha do tempo do vídeo final (também gravadas na imagem do MP4) |
+| `Revolta_de_Manuel_Congo_FINAL.mp4` | Vídeo final: **5min25s**, H.264 High, 1920×1080, 16:9, 30 fps, AAC 48 kHz estéreo 192 kbps, *faststart*, **161 MB** |
+| `Legendas.srt` | 83 legendas, sincronizadas com a linha do tempo do vídeo final (também gravadas na imagem do MP4) |
 | `Referencias.txt` | Bibliografia, sites, créditos de cada imagem (com link), trilha e fontes tipográficas |
 | `Relatorio_de_Edicao.md` | Este relatório |
 
@@ -17,19 +17,19 @@ Os arquivos originais estão preservados sem alteração em `documentario/origin
 
 | Tempo | Bloco | Gravação | Conteúdo visual |
 |---|---|---|---|
-| 0:00–0:16 | Abertura | — | Mapa de 1839, título, 6 integrantes, professor, disciplina, turma |
-| 0:16–1:00 | Cap. 1: Sociedade escravista no Vale do Paraíba | 1000382169 | Mapa de 1839 (Vassouras e Paty do Alferes), Calixto, Rugendas |
-| 1:00–1:26 | Cap. 2: Café e trabalho escravizado | 1000380028 | Duas fotografias de Marc Ferrez |
-| 1:26–2:08 | Cap. 3: Manuel Congo | 1000382137 (Cauã) | Rugendas (*Navio negreiro*), mapa; aviso de que não há retratos |
-| 2:08–2:50 | Cap. 4: Mariana Crioula | 1000382134 (Cauã) | Só o aluno; aviso de que não há retratos |
-| 2:50–3:08 | Cap. 5: A fuga coletiva de 1838 | 1000382171 | Rugendas (floresta) |
-| 3:08–3:49 | Cap. 6: Por que um quilombo? | 1000382175 | Debret, Rugendas (floresta, detalhe) |
-| 3:49–4:27 | Cap. 7: Reação de senhores e autoridades | 1000382174 | Rugendas (*Capitão do mato*) |
-| 4:27–5:19 | Cap. 8: Repressão e destino | 1000381675 | 2 notas históricas, Igreja Matriz de Vassouras |
-| 5:19–5:41 | Cap. 9: O que a revolta revela (reflexão final) | 1000380031 | Marc Ferrez |
-| 5:41–6:24 | Créditos | — | Integrantes, referências, sites, imagens, trilha |
+| 0:00–0:12 | Abertura | — | Mapa de 1839, título, 6 integrantes, professor, disciplina, turma (2º DS B) |
+| 0:12–0:53 | Cap. 1: Sociedade escravista no Vale do Paraíba | 1000382169 | Mapa de 1839 (Vassouras e Paty do Alferes), Calixto, Rugendas |
+| 0:53–1:16 | Cap. 2: Café e trabalho escravizado | 1000380028 | Duas fotografias de Marc Ferrez |
+| 1:16–1:55 | Cap. 3: Manuel Congo | 1000382137 (Cauã) | Rugendas (*Navio negreiro*), mapa; aviso de que não há retratos |
+| 1:55–2:35 | Cap. 4: Mariana Crioula | 1000382134 (Cauã) | Só o aluno; aviso de que não há retratos |
+| 2:35–2:50 | Cap. 5: A fuga coletiva de 1838 | 1000382171 | Rugendas (floresta) |
+| 2:50–3:25 | Cap. 6: Por que um quilombo? | 1000382175 | Debret, Rugendas (floresta, detalhe) |
+| 3:25–3:56 | Cap. 7: Reação de senhores e autoridades | 1000382174 | Rugendas (*Capitão do mato*) |
+| 3:56–4:46 | Cap. 8: Repressão e destino | 1000381675 | 2 notas históricas, Igreja Matriz de Vassouras |
+| 4:46–5:05 | Cap. 9: O que a revolta revela (reflexão final) | 1000380031 | Marc Ferrez |
+| 5:05–5:25 | Créditos | — | Integrantes, referências, sites, imagens, trilha |
 
-A ordem dos capítulos foi definida pela transcrição do conteúdo, não pelo nome dos arquivos. Cada capítulo abre com uma cartela de 2,4 s. Durante a fala, a gravação vertical aparece emoldurada à esquerda, sem cortes nem deformação. À direita ficam o número do capítulo, o título e a pergunta do roteiro do professor. As imagens históricas entram em tela cheia por cima, com a voz do aluno continuando, e cada uma traz legenda de autoria e data.
+A ordem dos capítulos foi definida pela transcrição do conteúdo, não pelo nome dos arquivos. Para caber no limite de 5min30s, não há cartelas separadas entre capítulos: o número, o título e a pergunta de cada capítulo aparecem ao lado do aluno durante a fala. Durante a fala, a gravação vertical aparece emoldurada à esquerda, sem cortes nem deformação. À direita ficam o número do capítulo, o título e a pergunta do roteiro do professor. As imagens históricas entram em tela cheia por cima, com a voz do aluno continuando, e cada uma traz legenda de autoria e data.
 
 ## 3. O que foi feito
 
@@ -40,8 +40,8 @@ A ordem dos capítulos foi definida pela transcrição do conteúdo, não pelo n
 - Transições: escurecimento curto (0,35 s) entre blocos e fusões nas imagens. Sem efeitos chamativos.
 
 **Cortes**
-- Os cortes foram feitos pelos *timestamps* de cada palavra. Só se encurtaram pausas acima de 0,75 s (ficam 0,45 s). Houve três cortes internos, nos capítulos 1, 6 e 7, todos cobertos por imagem histórica.
-- Não havia erros de gravação nem trechos repetidos. **Nenhuma fala foi removida.** Todas as 759 palavras transcritas estão no vídeo.
+- Os cortes foram feitos pelos *timestamps* de cada palavra. Pausas acima de 0,45 s foram encurtadas para 0,28 s, para caber no limite de 5min30s.
+- Nos vídeos 6 e 7, os alunos liam a pergunta em voz alta antes de responder. Essa leitura foi cortada porque a pergunta já aparece escrita na tela. **Nenhuma informação foi removida:** todas as 744 palavras das respostas estão no vídeo.
 
 **Áudio**
 - Cada voz passou por filtro passa-altas (85 Hz), redução de ruído FFT, compressão leve e normalização EBU R128 em duas passagens para −16 LUFS. O vídeo 5 era o mais baixo (−30,9 LUFS) e foi igualado aos demais.
@@ -55,14 +55,14 @@ A ordem dos capítulos foi definida pela transcrição do conteúdo, não pelo n
 
 | Verificação | Resultado |
 |---|---|
-| Duração entre 5 e 8 min | ✅ 6min24s (384,4 s), incluindo abertura e créditos |
+| Duração máxima de 5min30s | ✅ 5min25s (325,4 s), incluindo abertura e créditos |
 | Formato | ✅ H.264 High, 1920×1080, 30 fps, yuv420p, AAC 48 kHz |
 | Integridade (decodificação completa com FFmpeg) | ✅ nenhum erro |
 | Nove tópicos presentes e na ordem pedida | ✅ conferido pela transcrição |
 | Nomes na abertura e nos créditos | ✅ grafia e ordem exatas (conferido em quadros renderizados) |
-| Loudness | ✅ −16,4 LUFS integrado. Capítulos entre −16,0 e −15,9 LUFS. Pico −4,2 dBFS |
-| Trilha × voz | ✅ trilha a ~−37,6 LUFS sob a fala (cerca de 21 dB abaixo da voz) e −26,8 LUFS nas cartelas |
-| Legendas cobrem todas as falas | ✅ 759 de 759 palavras. 85 legendas. Sem sobreposições. Menor duração 0,82 s |
+| Loudness | ✅ −16,2 LUFS integrado. Capítulos entre −16,0 e −15,8 LUFS. Pico −4,1 dBFS |
+| Trilha × voz | ✅ trilha cerca de 21 dB abaixo da voz durante a fala; sobe na abertura e nos créditos |
+| Legendas cobrem todas as falas | ✅ 744 de 744 palavras. 83 legendas. Sem sobreposições. Menor duração 0,82 s |
 | Imagens | ✅ todas em domínio público ou CC BY-SA, com autoria e data na tela e em `Referencias.txt` |
 
 **Limites desta verificação (o que não pude fazer):**

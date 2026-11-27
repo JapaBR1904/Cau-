@@ -30,7 +30,8 @@ d=json.load(open("legendas/transcricao_bruta.json"))
 srt=open("legendas/Legendas.srt",encoding="utf-8").read()
 blocos=[b for b in srt.strip().split("\n\n")]
 texto=" ".join(" ".join(b.split("\n")[2:]) for b in blocos)
-orig=" ".join(w[2].strip() for k in d for s in d[k] for w in s["words"])
+kk={e["clip"]:e["keep"] for e in edl}
+orig=" ".join(w[2].strip() for k in d for s in d[k] for w in s["words"] if any(a-0.05<=(w[0]+w[1])/2<=b+0.05 for a,b in kk[k]))
 for a_,b_ in FIX: orig=orig.replace(a_,b_)
 norm=lambda x: re.sub(r"[^\wÀ-ú]+"," ",x.replace("“","").replace("”","")).lower().split()
 R["palavras_transcritas"]=len(norm(orig)); R["palavras_legendadas"]=len(norm(texto))

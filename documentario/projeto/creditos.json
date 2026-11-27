@@ -1,29 +1,146 @@
 [
- {"titulo":"INTEGRANTES","y":170,"dur":7,"itens":[
-   {"t":"Cauã Maruta","s":"nome","gap":4},{"t":"Jadiel Elias","s":"nome","gap":4},{"t":"Thales Rafael","s":"nome","gap":4},
-   {"t":"Arthur Tartari","s":"nome","gap":4},{"t":"André Vinícius","s":"nome","gap":4},{"t":"Gabriel Lopes","s":"nome","gap":34},
-   {"t":"Professor Nicolas Labriola  ·  História  ·  2º EM B  ·  ETEC","s":"i","size":36}]},
- {"titulo":"REFERÊNCIAS BIBLIOGRÁFICAS","y":200,"dur":9,"itens":[
-   {"t":"GOMES, Flávio dos Santos. Histórias de quilombolas: mocambos e comunidades de senzalas no Rio de Janeiro, século XIX. São Paulo: Companhia das Letras, 2006.","s":"b","w":1400,"gap":22},
-   {"t":"SOUZA, Alan de Carvalho. Terras e escravos: a desordem senhorial no Vale do Paraíba. Jundiaí: Paco Editorial, 2012.","s":"b","w":1400,"gap":22},
-   {"t":"RAPOSO, Ignacio. História de Vassouras. Vassouras: Fundação 1º de Maio, 1935.","s":"b","w":1400,"gap":40},
-   {"t":"Obras indicadas na bibliografia do verbete “Manuel Congo” (Wikipédia), consultado na verificação histórica da edição.","s":"i","size":28,"w":1300}]},
- {"titulo":"SITES CONSULTADOS","y":200,"dur":8,"itens":[
-   {"t":"WIKIPÉDIA. Manuel Congo. Disponível em: pt.wikipedia.org/wiki/Manuel_Congo. Acesso em: 27 nov. 2026.","s":"b","w":1400,"gap":22},
-   {"t":"WIKIMEDIA COMMONS. Acervo de imagens e gravações em domínio público. Disponível em: commons.wikimedia.org. Acesso em: 27 nov. 2026.","s":"b","w":1400,"gap":22},
-   {"t":"BRASILIANA ICONOGRÁFICA. Gravuras de J. M. Rugendas e J.-B. Debret (via Wikimedia Commons).","s":"b","w":1400,"gap":22},
-   {"t":"BIBLIOTHÈQUE NATIONALE DE FRANCE (Gallica). Carta corographica da provincia do Rio de Janeiro, 1839 (via Wikimedia Commons).","s":"b","w":1400}]},
- {"titulo":"IMAGENS","y":110,"dur":11,"itens":[
-   {"t":"Carta corographica da provincia do Rio de Janeiro, C. J. de Niemeyer e outros, 1839 — Bibliothèque nationale de France · domínio público","s":"b","size":26,"w":1600,"gap":6},
-   {"t":"Benedito Calixto, Fazenda de café no Vale do Paraíba, início do séc. XX — Museu Paulista da USP · domínio público","s":"b","size":26,"w":1600,"gap":6},
-   {"t":"Johann Moritz Rugendas, Habitação de negros; Floresta virgem perto de Mangaratiba; Navio negreiro; Capitão do mato (c. 1823–1835) · domínio público","s":"b","size":26,"w":1600,"gap":6},
-   {"t":"Jean-Baptiste Debret, Feitores castigando negros (1834–1839) — Brasiliana Iconográfica · domínio público","s":"b","size":26,"w":1600,"gap":6},
-   {"t":"Marc Ferrez, fotografias de fazendas de café no Vale do Paraíba (c. 1882–1885) · domínio público","s":"b","size":26,"w":1600,"gap":6},
-   {"t":"Igreja Matriz de N. S. da Conceição, Vassouras — foto de Eduardo P. (2011), licença CC BY-SA 3.0","s":"b","size":26,"w":1600,"gap":22},
-   {"t":"Todas as imagens foram obtidas no Wikimedia Commons. Não existem retratos conhecidos de Manuel Congo e Mariana Crioula; nenhuma imagem deste vídeo os representa.","s":"i","size":28,"w":1500}]},
- {"titulo":"TRILHA SONORA","y":220,"dur":8,"itens":[
-   {"t":"Erik Satie — Gymnopédie nº 1 (1888). Interpretação: Robin Alciatore (Musopen) · domínio público","s":"b","w":1500,"gap":16},
-   {"t":"Frédéric Chopin — Noturno em mi menor, op. 72 nº 1 (1827). Gravação em domínio público (CC0) · Wikimedia Commons","s":"b","w":1500,"gap":50},
-   {"t":"Legendas transcritas com Whisper e revisadas. Edição com FFmpeg e Python.","s":"i","size":28,"w":1500,"gap":60},
-   {"t":"ETEC  ·  2º EM B  ·  2026","s":"h","size":34}]}
+ {
+  "titulo": "INTEGRANTES",
+  "y": 170,
+  "dur": 5,
+  "itens": [
+   {
+    "t": "Cauã Maruta",
+    "s": "nome",
+    "gap": 4
+   },
+   {
+    "t": "Jadiel Elias",
+    "s": "nome",
+    "gap": 4
+   },
+   {
+    "t": "Thales Rafael",
+    "s": "nome",
+    "gap": 4
+   },
+   {
+    "t": "Arthur Tartari",
+    "s": "nome",
+    "gap": 4
+   },
+   {
+    "t": "André Vinícius",
+    "s": "nome",
+    "gap": 4
+   },
+   {
+    "t": "Gabriel Lopes",
+    "s": "nome",
+    "gap": 34
+   },
+   {
+    "t": "Professor Nicolas Labriola  ·  História  ·  2º DS B  ·  ETEC",
+    "s": "i",
+    "size": 36
+   }
+  ]
+ },
+ {
+  "titulo": "REFERÊNCIAS E SITES CONSULTADOS",
+  "y": 150,
+  "dur": 7,
+  "itens": [
+   {
+    "t": "GOMES, Flávio dos Santos. Histórias de quilombolas: mocambos e comunidades de senzalas no Rio de Janeiro, século XIX. São Paulo: Companhia das Letras, 2006.",
+    "s": "b",
+    "size": 28,
+    "w": 1500,
+    "gap": 12
+   },
+   {
+    "t": "SOUZA, Alan de Carvalho. Terras e escravos: a desordem senhorial no Vale do Paraíba. Jundiaí: Paco Editorial, 2012.",
+    "s": "b",
+    "size": 28,
+    "w": 1500,
+    "gap": 12
+   },
+   {
+    "t": "RAPOSO, Ignacio. História de Vassouras. Vassouras: Fundação 1º de Maio, 1935.",
+    "s": "b",
+    "size": 28,
+    "w": 1500,
+    "gap": 12
+   },
+   {
+    "t": "(obras indicadas na bibliografia do verbete “Manuel Congo”, Wikipédia)",
+    "s": "i",
+    "size": 26,
+    "w": 1400,
+    "gap": 30
+   },
+   {
+    "t": "WIKIPÉDIA. Manuel Congo. Disponível em: pt.wikipedia.org/wiki/Manuel_Congo. Acesso em: 27 nov. 2026.",
+    "s": "b",
+    "size": 28,
+    "w": 1500,
+    "gap": 12
+   },
+   {
+    "t": "WIKIMEDIA COMMONS. Disponível em: commons.wikimedia.org. Acesso em: 27 nov. 2026.",
+    "s": "b",
+    "size": 28,
+    "w": 1500
+   }
+  ]
+ },
+ {
+  "titulo": "IMAGENS E TRILHA SONORA",
+  "y": 110,
+  "dur": 8,
+  "itens": [
+   {
+    "t": "Carta corographica da provincia do Rio de Janeiro, C. J. de Niemeyer e outros, 1839 — Bibliothèque nationale de France",
+    "s": "b",
+    "size": 25,
+    "w": 1650,
+    "gap": 4
+   },
+   {
+    "t": "J. M. Rugendas e J.-B. Debret, litografias (1823–1839) — Brasiliana Iconográfica  ·  Benedito Calixto, Fazenda de café no Vale do Paraíba — Museu Paulista da USP",
+    "s": "b",
+    "size": 25,
+    "w": 1650,
+    "gap": 4
+   },
+   {
+    "t": "Marc Ferrez, fotografias (c. 1882–1885)  ·  Igreja Matriz de Vassouras, foto de Eduardo P. (2011), CC BY-SA 3.0  ·  demais imagens em domínio público, via Wikimedia Commons",
+    "s": "b",
+    "size": 25,
+    "w": 1650,
+    "gap": 4
+   },
+   {
+    "t": "Não existem retratos conhecidos de Manuel Congo e Mariana Crioula; nenhuma imagem deste vídeo os representa.",
+    "s": "i",
+    "size": 26,
+    "w": 1600,
+    "gap": 26
+   },
+   {
+    "t": "Erik Satie — Gymnopédie nº 1, interpretação de Robin Alciatore (Musopen), domínio público  ·  Frédéric Chopin — Noturno em mi menor, op. 72 nº 1, gravação CC0",
+    "s": "b",
+    "size": 25,
+    "w": 1650,
+    "gap": 26
+   },
+   {
+    "t": "Legendas transcritas com Whisper e revisadas. Edição com FFmpeg e Python.",
+    "s": "i",
+    "size": 26,
+    "w": 1500,
+    "gap": 30
+   },
+   {
+    "t": "ETEC  ·  2º DS B  ·  2026",
+    "s": "h",
+    "size": 32
+   }
+  ]
+ }
 ]

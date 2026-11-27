@@ -32,12 +32,12 @@ def _n(d):
         d.text((x,320+row*76),nm,font=TIT(58),fill=CREAM,anchor="ma")
     ornament(d,W/2,600,w=220)
     d.text((W/2,640),"Professor Nicolas Labriola",font=TIT(48),fill=CREAM,anchor="ma")
-    d.text((W/2,710),"História  ·  2º EM B  ·  ETEC",font=ITA(40),fill=MUTED,anchor="ma")
+    d.text((W/2,710),"História  ·  2º DS B  ·  ETEC",font=ITA(40),fill=MUTED,anchor="ma")
     d.text((W/2,770),"Projeto Vozes da Resistência — Escravidão, liberdade e luta por direitos",font=ITA(32),fill=MUTED,anchor="ma")
 L_nom=layer(_n)
 L_cred=layer(lambda d: d.text((W-60,H-50),"Carta corográfica da Província do Rio de Janeiro, 1839 · Bibliothèque nationale de France",font=BODY(22),fill=(150,135,110),anchor="rs"))
 import os
-DUR=16.0; n=0 if os.path.exists("projeto/tmp/abertura.mp4") else int(DUR*FPS)
+DUR=12.0; n=int(DUR*FPS)
 p=subprocess.Popen(["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r",str(FPS),"-i","-","-c:v","libx264","-crf","16","-preset","fast","-pix_fmt","yuv420p","projeto/tmp/abertura.mp4"],stdin=subprocess.PIPE) if n else None
 sw,sh=mapa.size
 for i in range(n):
@@ -49,12 +49,12 @@ for i in range(n):
     dark=0.30 if t>0.0 else 0.0
     fr=Image.blend(Image.new("RGB",(W,H),(10,7,5)),fr,0.36)
     fr=fr.convert("RGBA")
-    for L,a,b in [(L_sup,1.0,7.6),(L_tit,1.8,7.6),(L_orn,2.4,7.6),(L_data,2.8,7.6),(L_nom,8.2,15.2),(L_cred,1.0,15.2)]:
+    for L,a,b in [(L_sup,0.6,5.3),(L_tit,1.1,5.3),(L_orn,1.5,5.3),(L_data,1.8,5.3),(L_nom,5.9,11.4),(L_cred,0.6,11.4)]:
         al=alpha_at(t,a,b)
         if al>0:
             l=L.copy(); l.putalpha(l.getchannel("A").point(lambda v:int(v*al))); fr.alpha_composite(l)
     fr=fr.convert("RGB")
-    g=min(1,t/1.2,(DUR-t)/0.6)
+    g=min(1,t/0.8,(DUR-t)/0.5)
     if g<1: fr=Image.blend(Image.new("RGB",(W,H),(0,0,0)),fr,max(0,g))
     p.stdin.write(fr.tobytes())
 if p: p.stdin.close(); p.wait(); print("abertura ok")

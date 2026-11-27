@@ -1,10 +1,10 @@
 # Monta o documentário completo.
 import json, subprocess, sys, os
 sys.path.insert(0,"projeto"); from legendas import wrap
-T="projeto/tmp/"; FPS=30; CARD=2.4; OPEN=16.0
+T="projeto/tmp/"; FPS=30; CARD=0; OPEN=12.0
 edl=json.load(open("projeto/edl.json")); broll=json.load(open("projeto/broll.json"))
 cues=json.load(open("projeto/cues.json")); creds=json.load(open("projeto/creditos.json"))
-NOTAS={8:[("8a",2.9,7.6),("8b",24.3,7.4)]}
+NOTAS={8:[(k,v[0],v[1]) for k,v in json.load(open("projeto/notas_tempos.json")).items()]}
 ENC=["-c:v","libx264","-crf","16","-preset","fast","-pix_fmt","yuv420p","-r","30","-c:a","pcm_s16le","-ar","48000","-ac","2"]
 def run(c):
     r=subprocess.run(c,capture_output=True,text=True)
@@ -36,14 +36,13 @@ if __name__=="__main__":
     marcas={}
     for e in edl:
         n=e["n"]
-        still(f"recursos/graficos/card_{n}.png",CARD,T+f"seg_{n:02d}a_card.mkv",0.45,0.45); seq.append(T+f"seg_{n:02d}a_card.mkv"); t+=CARD
         D=capitulo(e,T+f"seg_{n:02d}b_cap.mkv"); seq.append(T+f"seg_{n:02d}b_cap.mkv")
         marcas[n]=t
         for a,b,txt in cues[e["clip"]]: srt.append((t+a,t+min(b,D-0.05),txt))
         t+=D; print("capítulo",n,"ok",round(t,2),flush=True)
     marcas["creditos"]=t
     for k,pg in enumerate(creds):
-        still(f"recursos/graficos/creditos_{k+1}.png",pg["dur"],T+f"seg_90_cred{k+1}.mkv",0.7,0.7); seq.append(T+f"seg_90_cred{k+1}.mkv"); t+=pg["dur"]
+        still(f"recursos/graficos/creditos_{k+1}.png",pg["dur"],T+f"seg_90_cred{k+1}.mkv",0.5,0.5); seq.append(T+f"seg_90_cred{k+1}.mkv"); t+=pg["dur"]
     open(T+"lista.txt","w").write("".join(f"file '{os.path.abspath(s)}'\n" for s in seq))
     run(["ffmpeg","-y","-f","concat","-safe","0","-i",T+"lista.txt","-c","copy",T+"montagem.mkv"])
     json.dump(dict(total=t,marcas=marcas),open(T+"linha_do_tempo.json","w"),indent=1)

@@ -7,15 +7,18 @@ MAXC=42
 def remap(keep,t):
     off=0
     for a,b in keep:
-        if t<a: return off
+        if t<a: return off if a-t<0.6 else None
         if t<=b: return off+(t-a)
         off+=b-a
-    return off
+    return off if t-keep[-1][1]<0.6 else None
 def cues_for(clip,keep,d):
     words=[]
     for s in d[clip]:
         for w in s["words"]:
-            words.append([remap(keep,w[0]),remap(keep,w[1]),w[2].strip()])
+            m=(w[0]+w[1])/2
+            if not any(a-0.05<=m<=b+0.05 for a,b in keep): continue  # palavra fora dos trechos mantidos
+            a0=remap(keep,max(w[0],keep[0][0])); a1=remap(keep,min(w[1],keep[-1][1]))
+            words.append([a0,a1,w[2].strip()])
     # agrupa em frases curtas: quebra em pontuação ou quando passar de 2 linhas
     FUNC={"a","o","as","os","da","do","de","das","dos","e","que","para","na","no","nas","nos","um","uma","com","em","pela","pelo","sua","seu","ao","à","mas","onde","entre","como","mais","dos","se","eles","ela","ele","muito","receber"}
     cues=[];cur=[]

@@ -26,7 +26,7 @@
  "1b": {
   "cap": 1,
   "t": 11.9,
-  "dur": 10.7,
+  "dur": 10.53,
   "img": "recursos/imagens/calixto_fazenda.jpg",
   "mode": "contain",
   "maxh": 760,
@@ -41,8 +41,8 @@
  },
  "1c": {
   "cap": 1,
-  "t": 26.7,
-  "dur": 6.1,
+  "t": 26.53,
+  "dur": 6.03,
   "img": "recursos/imagens/rugendas_habitacao_recorte.jpg",
   "zoom": [
    1.0,
@@ -105,7 +105,7 @@
  },
  "3a": {
   "cap": 3,
-  "t": 0.3,
+  "t": 0.15,
   "dur": 5.6,
   "img": "recursos/imagens/rugendas_navio_negreiro.jpg",
   "zoom": [
@@ -129,7 +129,7 @@
  },
  "3b": {
   "cap": 3,
-  "t": 5.0,
+  "t": 5.15,
   "dur": 5.6,
   "img": "recursos/imagens/mapa_niemeyer_1839_p3_anotado.jpg",
   "sepia": 0.25,
@@ -153,8 +153,8 @@
  },
  "5a": {
   "cap": 5,
-  "t": 0.3,
-  "dur": 7.9,
+  "t": 0.15,
+  "dur": 7.86,
   "img": "recursos/imagens/rugendas_mata_virgem_recorte.jpg",
   "zoom": [
    1.0,
@@ -175,8 +175,8 @@
  },
  "6a": {
   "cap": 6,
-  "t": 11.4,
-  "dur": 5.9,
+  "t": 7.89,
+  "dur": 5.73,
   "img": "recursos/imagens/debret_feitores_recorte.jpg",
   "mode": "contain",
   "maxh": 780,
@@ -191,8 +191,8 @@
  },
  "6b": {
   "cap": 6,
-  "t": 17.6,
-  "dur": 10.7,
+  "t": 13.67,
+  "dur": 10.69,
   "img": "recursos/imagens/rugendas_mata_virgem_recorte.jpg",
   "zoom": [
    1.2,
@@ -213,8 +213,8 @@
  },
  "7a": {
   "cap": 7,
-  "t": 14.0,
-  "dur": 6.6,
+  "t": 10.59,
+  "dur": 6.42,
   "img": "recursos/imagens/rugendas_capitao_mato.jpg",
   "mode": "contain",
   "maxh": 700,
@@ -229,7 +229,7 @@
  },
  "8a": {
   "cap": 8,
-  "t": 31.3,
+  "t": 31.06,
   "dur": 10.1,
   "img": "recursos/imagens/vassouras_matriz.jpg",
   "mode": "contain",
