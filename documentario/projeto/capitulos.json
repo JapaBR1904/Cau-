@@ -1,0 +1,49 @@
+[
+ {
+  "n": 1,
+  "titulo": "A sociedade escravista no Vale do Paraíba",
+  "pergunta": "Como era a sociedade escravista no Vale do Paraíba durante o século XIX?"
+ },
+ {
+  "n": 2,
+  "titulo": "O café e o trabalho escravizado",
+  "pergunta": "Qual era a importância da produção cafeeira e do trabalho escravizado naquela região?"
+ },
+ {
+  "n": 3,
+  "titulo": "Manuel Congo",
+  "pergunta": "Quem foi Manuel Congo?",
+  "nota": "Não se conhecem retratos de Manuel Congo. As imagens exibidas neste capítulo representam o contexto do período e não a sua pessoa."
+ },
+ {
+  "n": 4,
+  "titulo": "Mariana Crioula",
+  "pergunta": "Quem foi Mariana Crioula?",
+  "nota": "Não se conhecem retratos de Mariana Crioula. Por isso, este capítulo não apresenta imagens que a representem."
+ },
+ {
+  "n": 5,
+  "titulo": "A fuga coletiva de 1838",
+  "pergunta": "Como ocorreu a fuga coletiva dos escravizados em 1838?"
+ },
+ {
+  "n": 6,
+  "titulo": "Por que um quilombo?",
+  "pergunta": "Por que os fugitivos decidiram organizar um quilombo?"
+ },
+ {
+  "n": 7,
+  "titulo": "A reação dos senhores e das autoridades",
+  "pergunta": "Como os proprietários e as autoridades reagiram?"
+ },
+ {
+  "n": 8,
+  "titulo": "A repressão e o destino dos revoltosos",
+  "pergunta": "Como ocorreu a repressão ao movimento? Qual foi o destino de Manuel Congo e dos demais participantes?"
+ },
+ {
+  "n": 9,
+  "titulo": "O que a revolta revela",
+  "pergunta": "O que esse episódio revela sobre a resistência dos escravizados nas regiões de expansão cafeeira?"
+ }
+]

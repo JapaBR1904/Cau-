@@ -1,0 +1,96 @@
+VOZES DA RESISTÊNCIA — A REVOLTA DE MANUEL CONGO (1838)
+Minidocumentário · História · Prof. Nicolas Labriola · 2º EM B · ETEC · 2026
+Integrantes: Cauã Maruta, Jadiel Elias, Thales Rafael, Arthur Tartari, André Vinícius, Gabriel Lopes
+
+==========================================================================
+1. REFERÊNCIAS BIBLIOGRÁFICAS
+==========================================================================
+As obras abaixo são as indicadas na bibliografia do verbete "Manuel Congo"
+(Wikipédia), consultado para a verificação histórica durante a edição.
+Os livros em si NÃO foram lidos durante a edição. Se o grupo usou outras
+fontes para escrever as falas, elas devem ser acrescentadas aqui.
+
+GOMES, Flávio dos Santos. Histórias de quilombolas: mocambos e comunidades
+  de senzalas no Rio de Janeiro, século XIX. São Paulo: Companhia das Letras, 2006.
+
+SOUZA, Alan de Carvalho. Terras e escravos: a desordem senhorial no Vale do
+  Paraíba. Jundiaí: Paco Editorial, 2012.
+
+RAPOSO, Ignacio. História de Vassouras. Vassouras: Fundação 1º de Maio, 1935.
+
+==========================================================================
+2. SITES CONSULTADOS
+==========================================================================
+WIKIPÉDIA. Manuel Congo. Disponível em: https://pt.wikipedia.org/wiki/Manuel_Congo
+  (revisão 73029097). Acesso em: 27 nov. 2026.
+  Usado para conferir datas, nomes, penas e locais citados nas falas.
+
+WIKIMEDIA COMMONS. Disponível em: https://commons.wikimedia.org. Acesso em: 27 nov. 2026.
+  Fonte de todas as imagens e gravações musicais (ver itens 3 e 4).
+
+==========================================================================
+3. IMAGENS (todas obtidas no Wikimedia Commons)
+==========================================================================
+- Carta corographica da provincia do Rio de Janeiro, segundo os reconhecimentos
+  feitos pelo Coronel Conrado Jacob de Niemeyer [e outros], 1839.
+  Bibliothèque nationale de France (Gallica, btv1b531464723). Domínio público.
+  https://commons.wikimedia.org/wiki/File:Carta_corographica_da_provincia_do_Rio_de_Janeiro_-_segundo_os_reconhecimentos_feitos_pelo_Coronel_Conrado_Jacob_de_Niemeyer_-_btv1b531464723_(3_of_4).jpg
+  (A elipse que destaca Vassouras e Paty do Alferes foi acrescentada na edição.)
+
+- Benedito Calixto. Fazenda de café no Vale do Paraíba. Óleo sobre tela,
+  início do séc. XX. Museu Paulista da USP. Domínio público.
+  https://commons.wikimedia.org/wiki/File:Benedito_Calixto_-_Fazenda_de_Café_-_Vale_do_Paraíba.jpg
+
+- Johann Moritz Rugendas. Habitation de nègres (Habitação de negros).
+  Litografia, Voyage pittoresque dans le Brésil, 1835. Brasiliana Iconográfica. Domínio público.
+  https://commons.wikimedia.org/wiki/File:Habitation_de_négres,_da_Coleção_Brasiliana_Iconográfica.jpg
+
+- Johann Moritz Rugendas. Forêt vierge près Manqueritipa, dans la province de
+  Rio de Janeiro (Floresta virgem). Litografia, 1835. Brasiliana Iconográfica. Domínio público.
+  https://commons.wikimedia.org/wiki/File:Forèt_vierge_près_Manqueritipa,_dans_la_province_de_Rio_de_Janeiro,_da_Coleção_Brasiliana_Iconográfica.jpg
+
+- Johann Moritz Rugendas. Navio negreiro, c. 1830. Domínio público.
+  https://commons.wikimedia.org/wiki/File:Navio_Negreiro_by_Johann_Moritz_Rugendas_(1830)_(no_borders).jpg
+
+- Johann Moritz Rugendas. Capitão do mato, c. 1823. Domínio público.
+  https://commons.wikimedia.org/wiki/File:Capitao-mato.jpg
+
+- Jean-Baptiste Debret. Feitors corrigeant des nègres (Feitores castigando negros).
+  Litografia, Voyage pittoresque et historique au Brésil, 1834–1839.
+  Brasiliana Iconográfica. Domínio público.
+  https://commons.wikimedia.org/wiki/File:Feitors_corrigeant_des_negres_(2),_da_Coleção_Brasiliana_Iconográfica.jpg
+
+- Marc Ferrez. Escravizados em terreiro de fazenda de café, c. 1885. Fotografia. Domínio público.
+  https://commons.wikimedia.org/wiki/File:Slaves_in_coffee_farm_by_marc_ferrez_1885.jpg
+
+- Marc Ferrez. Escravizados colhendo café, Vale do Paraíba, c. 1883. Fotografia. Domínio público.
+  https://commons.wikimedia.org/wiki/File:Escravos_colhendo_café.jpg
+
+- Marc Ferrez. Escravizados em cafezal no Vale do Paraíba, c. 1882. Fotografia. Domínio público.
+  https://commons.wikimedia.org/wiki/File:Slaves_working_on_a_coffee_plantation_01.jpg
+
+- Eduardo P. Igreja Matriz de Nossa Senhora da Conceição (Vassouras), 2011.
+  Fotografia. Licença CC BY-SA 3.0.
+  https://commons.wikimedia.org/wiki/File:Igreja_Matriz_de_Nossa_Senhora_da_Conceição_(Vassouras).jpg
+
+Observação: não existem retratos conhecidos de Manuel Congo ou de Mariana
+Crioula. Nenhuma imagem do vídeo os representa, e isso é informado na tela.
+As fotografias de Marc Ferrez são das décadas de 1880, posteriores à revolta,
+e as legendas na tela informam a data de cada uma.
+
+==========================================================================
+4. TRILHA SONORA
+==========================================================================
+- Erik Satie. Gymnopédie nº 1 (1888). Interpretação: Robin Alciatore (Musopen).
+  Domínio público.
+  https://commons.wikimedia.org/wiki/File:Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg
+
+- Frédéric Chopin. Noturno em mi menor, op. 72 nº 1 (comp. 1827). Gravação CC0.
+  https://commons.wikimedia.org/wiki/File:Chopin_Nocturne_in_Em,_Op._posth._72.ogg
+
+==========================================================================
+5. FONTES TIPOGRÁFICAS E FERRAMENTAS
+==========================================================================
+- Cormorant Garamond e EB Garamond (SIL Open Font License), via Fontsource.
+- Inter (SIL Open Font License), nas legendas.
+- Transcrição: faster-whisper (modelo large-v3), revisada. Edição: FFmpeg e Python (Pillow).

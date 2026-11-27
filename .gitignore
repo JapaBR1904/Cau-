@@ -1,0 +1,18 @@
+# Material dos alunos e mídias pesadas: não versionar
+documentario/originais/
+documentario/audio/
+documentario/legendas/
+documentario/exportacao/*.mp4
+documentario/exportacao/*.srt
+documentario/projeto/tmp/
+documentario/projeto/cues.json
+documentario/projeto/*.log
+documentario/recursos/imagens/
+documentario/recursos/musica/
+documentario/recursos/graficos/
+documentario/recursos/fontes/
+documentario/recursos/wikipedia_*
+*.mp4
+*.wav
+*.mkv
+__pycache__/

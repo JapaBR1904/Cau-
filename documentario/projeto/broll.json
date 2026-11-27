@@ -1,0 +1,269 @@
+{
+ "1a": {
+  "cap": 1,
+  "t": 0.2,
+  "dur": 9.8,
+  "img": "recursos/imagens/mapa_niemeyer_1839_p3_anotado.jpg",
+  "sepia": 0.25,
+  "sat": 0.8,
+  "zoom": [
+   1.0,
+   2.6
+  ],
+  "c0": [
+   0.55,
+   0.35
+  ],
+  "c1": [
+   0.72,
+   0.1
+  ],
+  "cap_txt": [
+   "Carta corográfica da Província do Rio de Janeiro, 1839",
+   "C. J. de Niemeyer e outros · Bibliothèque nationale de France · destaque acrescentado pelo grupo"
+  ]
+ },
+ "1b": {
+  "cap": 1,
+  "t": 11.9,
+  "dur": 10.7,
+  "img": "recursos/imagens/calixto_fazenda.jpg",
+  "mode": "contain",
+  "maxh": 760,
+  "zoom": [
+   1.0,
+   1.06
+  ],
+  "cap_txt": [
+   "Benedito Calixto, Fazenda de café no Vale do Paraíba",
+   "Óleo sobre tela, início do séc. XX · Museu Paulista da USP · representação posterior ao período"
+  ]
+ },
+ "1c": {
+  "cap": 1,
+  "t": 26.7,
+  "dur": 6.1,
+  "img": "recursos/imagens/rugendas_habitacao_recorte.jpg",
+  "zoom": [
+   1.0,
+   1.06
+  ],
+  "c0": [
+   0.5,
+   0.55
+  ],
+  "c1": [
+   0.45,
+   0.5
+  ],
+  "cap_txt": [
+   "Johann Moritz Rugendas, Habitação de negros",
+   "Litografia, Viagem pitoresca através do Brasil (1835) · Brasiliana Iconográfica"
+  ],
+  "mode": "contain",
+  "maxh": 800
+ },
+ "2a": {
+  "cap": 2,
+  "t": 3.6,
+  "dur": 6.3,
+  "img": "recursos/imagens/ferrez_terreiro_1885.jpg",
+  "sepia": 0.3,
+  "zoom": [
+   1.0,
+   1.1
+  ],
+  "c0": [
+   0.5,
+   0.5
+  ],
+  "c1": [
+   0.55,
+   0.45
+  ],
+  "cap_txt": [
+   "Marc Ferrez, escravizados em terreiro de café, c. 1885",
+   "Fotografia · registro décadas posterior à revolta de 1838"
+  ]
+ },
+ "2b": {
+  "cap": 2,
+  "t": 12.8,
+  "dur": 5.4,
+  "img": "recursos/imagens/ferrez_colheita_1883.jpg",
+  "mode": "contain",
+  "maxh": 800,
+  "sepia": 0.3,
+  "zoom": [
+   1.0,
+   1.05
+  ],
+  "cap_txt": [
+   "Marc Ferrez, colheita de café no Vale do Paraíba, c. 1883",
+   "Fotografia · registro décadas posterior à revolta de 1838"
+  ]
+ },
+ "3a": {
+  "cap": 3,
+  "t": 0.3,
+  "dur": 5.6,
+  "img": "recursos/imagens/rugendas_navio_negreiro.jpg",
+  "zoom": [
+   1.0,
+   1.1
+  ],
+  "c0": [
+   0.5,
+   0.5
+  ],
+  "c1": [
+   0.45,
+   0.55
+  ],
+  "cap_txt": [
+   "Johann Moritz Rugendas, Navio negreiro, c. 1830",
+   "Representação do tráfico atlântico de africanos escravizados"
+  ],
+  "fade_out": 0.05,
+  "cap_dur": 4.3
+ },
+ "3b": {
+  "cap": 3,
+  "t": 5.0,
+  "dur": 5.6,
+  "img": "recursos/imagens/mapa_niemeyer_1839_p3_anotado.jpg",
+  "sepia": 0.25,
+  "sat": 0.8,
+  "zoom": [
+   2.6,
+   3.1
+  ],
+  "c0": [
+   0.71,
+   0.1
+  ],
+  "c1": [
+   0.72,
+   0.1
+  ],
+  "cap_txt": [
+   "Vassouras e Paty do Alferes na carta corográfica de 1839",
+   "Bibliothèque nationale de France · destaque acrescentado pelo grupo"
+  ]
+ },
+ "5a": {
+  "cap": 5,
+  "t": 0.3,
+  "dur": 7.9,
+  "img": "recursos/imagens/rugendas_mata_virgem_recorte.jpg",
+  "zoom": [
+   1.0,
+   1.1
+  ],
+  "c0": [
+   0.5,
+   0.5
+  ],
+  "c1": [
+   0.55,
+   0.45
+  ],
+  "cap_txt": [
+   "Johann Moritz Rugendas, Floresta virgem na Província do Rio de Janeiro",
+   "Litografia, Viagem pitoresca através do Brasil (1835) · Brasiliana Iconográfica"
+  ]
+ },
+ "6a": {
+  "cap": 6,
+  "t": 11.4,
+  "dur": 5.9,
+  "img": "recursos/imagens/debret_feitores_recorte.jpg",
+  "mode": "contain",
+  "maxh": 780,
+  "zoom": [
+   1.0,
+   1.05
+  ],
+  "cap_txt": [
+   "Jean-Baptiste Debret, Feitores castigando negros",
+   "Litografia, Viagem pitoresca e histórica ao Brasil (1834–1839) · Brasiliana Iconográfica"
+  ]
+ },
+ "6b": {
+  "cap": 6,
+  "t": 17.6,
+  "dur": 10.7,
+  "img": "recursos/imagens/rugendas_mata_virgem_recorte.jpg",
+  "zoom": [
+   1.2,
+   1.32
+  ],
+  "c0": [
+   0.35,
+   0.6
+  ],
+  "c1": [
+   0.42,
+   0.55
+  ],
+  "cap_txt": [
+   "Johann Moritz Rugendas, Floresta virgem na Província do Rio de Janeiro (detalhe)",
+   "Litografia (1835) · Brasiliana Iconográfica"
+  ]
+ },
+ "7a": {
+  "cap": 7,
+  "t": 14.0,
+  "dur": 6.6,
+  "img": "recursos/imagens/rugendas_capitao_mato.jpg",
+  "mode": "contain",
+  "maxh": 700,
+  "zoom": [
+   1.0,
+   1.05
+  ],
+  "cap_txt": [
+   "Johann Moritz Rugendas, Capitão do mato, c. 1823",
+   "Representação da captura de uma pessoa que fugia da escravidão"
+  ]
+ },
+ "8a": {
+  "cap": 8,
+  "t": 31.3,
+  "dur": 10.1,
+  "img": "recursos/imagens/vassouras_matriz.jpg",
+  "mode": "contain",
+  "maxh": 700,
+  "zoom": [
+   1.0,
+   1.05
+  ],
+  "cap_txt": [
+   "Igreja Matriz de N. S. da Conceição, Vassouras (RJ)",
+   "Foto: Eduardo P., 2011 · CC BY-SA 3.0 · o julgamento de 1839 ocorreu na praça diante da igreja"
+  ]
+ },
+ "9a": {
+  "cap": 9,
+  "t": 12.0,
+  "dur": 7.6,
+  "img": "recursos/imagens/ferrez_cafezal_1882.jpg",
+  "sepia": 0.3,
+  "zoom": [
+   1.0,
+   1.07
+  ],
+  "c0": [
+   0.5,
+   0.5
+  ],
+  "c1": [
+   0.52,
+   0.48
+  ],
+  "cap_txt": [
+   "Marc Ferrez, escravizados em cafezal no Vale do Paraíba, c. 1882",
+   "Fotografia · registro décadas posterior à revolta de 1838"
+  ]
+ }
+}
