@@ -29,7 +29,7 @@ Os arquivos originais estão preservados sem alteração em `documentario/origin
 | 4:46–5:05 | Cap. 9: O que a revolta revela (reflexão final) | 1000380031 | Marc Ferrez |
 | 5:05–5:25 | Créditos | — | Integrantes, referências, sites, imagens, trilha |
 
-A ordem dos capítulos foi definida pela transcrição do conteúdo, não pelo nome dos arquivos. Para caber no limite de 5min30s, não há cartelas separadas entre capítulos: o número, o título e a pergunta de cada capítulo aparecem ao lado do aluno durante a fala. Durante a fala, a gravação vertical aparece emoldurada à esquerda, sem cortes nem deformação. À direita ficam o número do capítulo, o título e a pergunta do roteiro do professor. As imagens históricas entram em tela cheia por cima, com a voz do aluno continuando, e cada uma traz legenda de autoria e data.
+A ordem dos capítulos foi definida pela transcrição do conteúdo, não pelo nome dos arquivos. Para caber no limite de 5min30s, não há cartelas separadas entre capítulos: o número, o título e a pergunta de cada capítulo aparecem ao lado do aluno durante a fala. A gravação vertical aparece emoldurada à esquerda, sem cortes nem deformação. As imagens históricas entram em tela cheia por cima, com a voz do aluno continuando, e cada uma traz legenda de autoria e data.
 
 ## 3. O que foi feito
 
@@ -45,7 +45,7 @@ A ordem dos capítulos foi definida pela transcrição do conteúdo, não pelo n
 
 **Áudio**
 - Cada voz passou por filtro passa-altas (85 Hz), redução de ruído FFT, compressão leve e normalização EBU R128 em duas passagens para −16 LUFS. O vídeo 5 era o mais baixo (−30,9 LUFS) e foi igualado aos demais.
-- A trilha usa Satie (*Gymnopédie nº 1*) até o capítulo 7, com fusão para Chopin (*Noturno em mi menor, op. 72*). O volume abaixa automaticamente sob as vozes (*sidechain*) e volta nas cartelas, na abertura e nos créditos.
+- A trilha usa Satie (*Gymnopédie nº 1*) até o capítulo 7, com fusão para Chopin (*Noturno em mi menor, op. 72*). O volume abaixa automaticamente sob as vozes (*sidechain*) e volta na abertura e nos créditos.
 
 **Legendas**
 - Transcrição com Whisper large-v3, depois revisada. Correções de grafia: "cafeíra" → "cafeeira", "maus tratos" → "maus-tratos", "batadas" → "chibatadas" e maiúscula em "Revolta de Manuel Congo".
